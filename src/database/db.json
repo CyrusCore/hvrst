@@ -1,0 +1,879 @@
+{
+  "users": {
+    "62882010140293": {
+      "jid": "62882010140293",
+      "name": "Mei",
+      "number": "62882010140293",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:11:36.426Z",
+      "lastSeen": "2026-01-05T07:19:05.445Z",
+      "cooldowns": {}
+    },
+    "6282276619684": {
+      "jid": "6282276619684",
+      "name": "yaya imut",
+      "number": "6282276619684",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:11:37.156Z",
+      "lastSeen": "2026-01-05T07:25:38.880Z",
+      "cooldowns": {
+        "h": 1767597517403
+      }
+    },
+    "6285184059746": {
+      "jid": "6285184059746",
+      "name": "XDBrine Craft|Nexvra Dev",
+      "number": "6285184059746",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:11:37.306Z",
+      "lastSeen": "2026-01-05T07:11:37.306Z",
+      "cooldowns": {}
+    },
+    "6288294676768": {
+      "jid": "6288294676768",
+      "name": "bob",
+      "number": "6288294676768",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:11:41.009Z",
+      "lastSeen": "2026-01-05T07:11:47.458Z",
+      "cooldowns": {}
+    },
+    "6282324624080": {
+      "jid": "6282324624080",
+      "name": "k",
+      "number": "6282324624080",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:12:02.935Z",
+      "lastSeen": "2026-01-05T07:13:33.231Z",
+      "cooldowns": {}
+    },
+    "6285708081448": {
+      "jid": "6285708081448",
+      "name": "Cench",
+      "number": "6285708081448",
+      "limit": 24,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:12:04.988Z",
+      "lastSeen": "2026-01-05T07:26:13.810Z",
+      "cooldowns": {
+        "h": 1767598005114,
+        "rvo": 1767597894206
+      }
+    },
+    "6287878378020": {
+      "jid": "6287878378020",
+      "name": "Fiyan",
+      "number": "6287878378020",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:12:05.359Z",
+      "lastSeen": "2026-01-05T07:26:08.684Z",
+      "cooldowns": {}
+    },
+    "62859185953185": {
+      "jid": "62859185953185",
+      "name": "bramszs",
+      "number": "62859185953185",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:12:14.933Z",
+      "lastSeen": "2026-01-05T07:32:15.759Z",
+      "cooldowns": {}
+    },
+    "6283106414327": {
+      "jid": "6283106414327",
+      "name": "Zann",
+      "number": "6283106414327",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:12:18.028Z",
+      "lastSeen": "2026-01-05T07:14:18.691Z",
+      "cooldowns": {}
+    },
+    "6281336992494": {
+      "jid": "6281336992494",
+      "name": "nina",
+      "number": "6281336992494",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:13:20.866Z",
+      "lastSeen": "2026-01-05T07:31:36.520Z",
+      "cooldowns": {}
+    },
+    "6285766851060": {
+      "jid": "6285766851060",
+      "name": "cia",
+      "number": "6285766851060",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:13:53.702Z",
+      "lastSeen": "2026-01-05T07:14:49.950Z",
+      "cooldowns": {}
+    },
+    "6281384842064": {
+      "jid": "6281384842064",
+      "name": "zyrhó kearny",
+      "number": "6281384842064",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:13:54.103Z",
+      "lastSeen": "2026-01-05T07:17:45.496Z",
+      "cooldowns": {}
+    },
+    "62857922146084": {
+      "jid": "62857922146084",
+      "name": "PAII — OWN APK PREM",
+      "number": "62857922146084",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:14:05.361Z",
+      "lastSeen": "2026-01-05T07:14:05.361Z",
+      "cooldowns": {}
+    },
+    "6281932829898": {
+      "jid": "6281932829898",
+      "name": "ivory",
+      "number": "6281932829898",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:14:22.910Z",
+      "lastSeen": "2026-01-05T07:30:54.873Z",
+      "cooldowns": {}
+    },
+    "84988289146": {
+      "jid": "84988289146",
+      "name": "BOT WA",
+      "number": "84988289146",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:14:23.151Z",
+      "lastSeen": "2026-01-05T07:14:23.151Z",
+      "cooldowns": {}
+    },
+    "6289528634430": {
+      "jid": "6289528634430",
+      "name": "UPAYBOT || CEK LIST JEDA!!!",
+      "number": "6289528634430",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:16:18.306Z",
+      "lastSeen": "2026-01-05T07:16:18.306Z",
+      "cooldowns": {}
+    },
+    "628979912020": {
+      "jid": "628979912020",
+      "name": "isall",
+      "number": "628979912020",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:17:18.906Z",
+      "lastSeen": "2026-01-05T07:24:18.588Z",
+      "cooldowns": {
+        "otak": 1767597537136
+      }
+    },
+    "6281529274719": {
+      "jid": "6281529274719",
+      "name": "arr",
+      "number": "6281529274719",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:17:29.049Z",
+      "lastSeen": "2026-01-05T07:17:29.049Z",
+      "cooldowns": {}
+    },
+    "6285147167235": {
+      "jid": "6285147167235",
+      "name": "ndaa",
+      "number": "6285147167235",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:17:53.454Z",
+      "lastSeen": "2026-01-05T07:26:42.194Z",
+      "cooldowns": {}
+    },
+    "6288286340889": {
+      "jid": "6288286340889",
+      "name": "Rsya",
+      "number": "6288286340889",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:18:09.936Z",
+      "lastSeen": "2026-01-05T07:18:55.839Z",
+      "cooldowns": {}
+    },
+    "62895433672424": {
+      "jid": "62895433672424",
+      "name": "salsa",
+      "number": "62895433672424",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:18:12.684Z",
+      "lastSeen": "2026-01-05T07:18:12.684Z",
+      "cooldowns": {}
+    },
+    "62895333330303": {
+      "jid": "62895333330303",
+      "name": "Nico Axel Audric",
+      "number": "62895333330303",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:18:16.010Z",
+      "lastSeen": "2026-01-05T07:18:16.010Z",
+      "cooldowns": {}
+    },
+    "6282132236075": {
+      "jid": "6282132236075",
+      "name": "Vinnn",
+      "number": "6282132236075",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:19:12.894Z",
+      "lastSeen": "2026-01-05T07:19:12.894Z",
+      "cooldowns": {}
+    },
+    "6287854550857": {
+      "jid": "6287854550857",
+      "name": "Elbar",
+      "number": "6287854550857",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:19:17.638Z",
+      "lastSeen": "2026-01-05T07:19:35.081Z",
+      "cooldowns": {}
+    },
+    "6281939946774": {
+      "jid": "6281939946774",
+      "name": "Yolanda Eza",
+      "number": "6281939946774",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:19:20.523Z",
+      "lastSeen": "2026-01-05T07:20:11.408Z",
+      "cooldowns": {}
+    },
+    "628388883578": {
+      "jid": "628388883578",
+      "name": "cece gemaccc",
+      "number": "628388883578",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:20:44.810Z",
+      "lastSeen": "2026-01-05T07:21:29.134Z",
+      "cooldowns": {}
+    },
+    "8801764591468": {
+      "jid": "8801764591468",
+      "name": "zeros khan zero",
+      "number": "8801764591468",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:21:22.234Z",
+      "lastSeen": "2026-01-05T07:21:22.234Z",
+      "cooldowns": {}
+    },
+    "6287786868174": {
+      "jid": "6287786868174",
+      "name": "Moza Store ( PABRIK CAPCUT PRO )",
+      "number": "6287786868174",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:21:40.651Z",
+      "lastSeen": "2026-01-05T07:21:40.651Z",
+      "cooldowns": {}
+    },
+    "6282137148970": {
+      "jid": "6282137148970",
+      "name": "Rangga ardians",
+      "number": "6282137148970",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:23:59.266Z",
+      "lastSeen": "2026-01-05T07:23:59.266Z",
+      "cooldowns": {}
+    },
+    "6285920080204": {
+      "jid": "6285920080204",
+      "name": "𝐒𝐡𝐚𝐥𝐳𝐢𝐞 ୨୧ ˖ ׂ",
+      "number": "6285920080204",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:25:15.155Z",
+      "lastSeen": "2026-01-05T07:32:06.727Z",
+      "cooldowns": {}
+    },
+    "6287785017733": {
+      "jid": "6287785017733",
+      "name": "RafaelMaytimo",
+      "number": "6287785017733",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:26:14.589Z",
+      "lastSeen": "2026-01-05T07:26:14.589Z",
+      "cooldowns": {}
+    },
+    "6285953778837": {
+      "jid": "6285953778837",
+      "name": "Fariz",
+      "number": "6285953778837",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:29:40.757Z",
+      "lastSeen": "2026-01-05T07:29:40.757Z",
+      "cooldowns": {}
+    },
+    "6285815567213": {
+      "jid": "6285815567213",
+      "name": "-PEPTA STORY-",
+      "number": "6285815567213",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:29:56.526Z",
+      "lastSeen": "2026-01-05T07:30:07.312Z",
+      "cooldowns": {}
+    },
+    "6282133720708": {
+      "jid": "6282133720708",
+      "name": "nachos",
+      "number": "6282133720708",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:30:39.529Z",
+      "lastSeen": "2026-01-05T07:30:39.529Z",
+      "cooldowns": {}
+    },
+    "6282139938572": {
+      "jid": "6282139938572",
+      "name": ".",
+      "number": "6282139938572",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:30:47.363Z",
+      "lastSeen": "2026-01-05T07:30:47.363Z",
+      "cooldowns": {}
+    },
+    "6282249398155": {
+      "jid": "6282249398155",
+      "name": "Wedi",
+      "number": "6282249398155",
+      "limit": 25,
+      "isPremium": false,
+      "isBanned": false,
+      "exp": 0,
+      "level": 1,
+      "balance": 0,
+      "unlockedFeatures": [],
+      "registeredAt": "2026-01-05T07:32:08.911Z",
+      "lastSeen": "2026-01-05T07:32:08.911Z",
+      "cooldowns": {}
+    }
+  },
+  "groups": {
+    "120363423200590201@g.us": {
+      "jid": "120363423200590201@g.us",
+      "name": "Unknown Group",
+      "welcome": false,
+      "leave": true,
+      "antilink": false,
+      "antitoxic": false,
+      "mute": false,
+      "warnings": [],
+      "goodbye": true,
+      "chatStats": {
+        "62859185953185@s.whatsapp.net": {
+          "count": 6,
+          "lastChat": 1767597858425
+        },
+        "628979912020@s.whatsapp.net": {
+          "count": 1,
+          "lastChat": 1767597858589
+        },
+        "6285708081448@s.whatsapp.net": {
+          "count": 2,
+          "lastChat": 1767597973811
+        }
+      }
+    },
+    "120363402623769958@g.us": {
+      "jid": "120363402623769958@g.us",
+      "name": "Unknown Group",
+      "welcome": true,
+      "leave": true,
+      "antilink": false,
+      "antitoxic": false,
+      "mute": false,
+      "warnings": [],
+      "chatStats": {
+        "6282276619684@s.whatsapp.net": {
+          "count": 41,
+          "lastChat": 1767597938881
+        },
+        "6288294676768@s.whatsapp.net": {
+          "count": 4,
+          "lastChat": 1767597107459
+        },
+        "6287878378020@s.whatsapp.net": {
+          "count": 45,
+          "lastChat": 1767597968685
+        },
+        "6281384842064@s.whatsapp.net": {
+          "count": 10,
+          "lastChat": 1767597465497
+        },
+        "6285708081448@s.whatsapp.net": {
+          "count": 13,
+          "lastChat": 1767597917154
+        },
+        "62859185953185@s.whatsapp.net": {
+          "count": 6,
+          "lastChat": 1767598283559
+        },
+        "628979912020@s.whatsapp.net": {
+          "count": 1,
+          "lastChat": 1767597471740
+        },
+        "6285147167235@s.whatsapp.net": {
+          "count": 7,
+          "lastChat": 1767598002195
+        },
+        "6288286340889@s.whatsapp.net": {
+          "count": 3,
+          "lastChat": 1767597535839
+        },
+        "62895433672424@s.whatsapp.net": {
+          "count": 1,
+          "lastChat": 1767597492685
+        },
+        "628388883578@s.whatsapp.net": {
+          "count": 4,
+          "lastChat": 1767597689135
+        },
+        "6285953778837@s.whatsapp.net": {
+          "count": 1,
+          "lastChat": 1767598180758
+        }
+      }
+    },
+    "120363151527417055@g.us": {
+      "jid": "120363151527417055@g.us",
+      "name": "Unknown Group",
+      "welcome": true,
+      "leave": true,
+      "antilink": false,
+      "antitoxic": false,
+      "mute": false,
+      "warnings": [],
+      "chatStats": {
+        "6285184059746@s.whatsapp.net": {
+          "count": 1,
+          "lastChat": 1767597097307
+        },
+        "6282249398155@s.whatsapp.net": {
+          "count": 1,
+          "lastChat": 1767598328912
+        }
+      }
+    },
+    "120363406296257277@g.us": {
+      "jid": "120363406296257277@g.us",
+      "name": "Unknown Group",
+      "welcome": true,
+      "leave": true,
+      "antilink": false,
+      "antitoxic": false,
+      "mute": false,
+      "warnings": [],
+      "chatStats": {
+        "6282324624080@s.whatsapp.net": {
+          "count": 5,
+          "lastChat": 1767597213232
+        },
+        "6283106414327@s.whatsapp.net": {
+          "count": 4,
+          "lastChat": 1767597258692
+        },
+        "84988289146@s.whatsapp.net": {
+          "count": 1,
+          "lastChat": 1767597263152
+        }
+      }
+    },
+    "120363303293948265@g.us": {
+      "jid": "120363303293948265@g.us",
+      "name": "Unknown Group",
+      "welcome": false,
+      "leave": true,
+      "antilink": false,
+      "antitoxic": false,
+      "mute": false,
+      "warnings": []
+    },
+    "120363288769564494@g.us": {
+      "jid": "120363288769564494@g.us",
+      "name": "Unknown Group",
+      "welcome": false,
+      "leave": false,
+      "antilink": false,
+      "antitoxic": false,
+      "mute": false,
+      "warnings": [],
+      "goodbye": false
+    },
+    "120363287252933482@g.us": {
+      "jid": "120363287252933482@g.us",
+      "name": "Unknown Group",
+      "welcome": true,
+      "leave": true,
+      "antilink": false,
+      "antitoxic": false,
+      "mute": false,
+      "warnings": [],
+      "chatStats": {
+        "6285766851060@s.whatsapp.net": {
+          "count": 2,
+          "lastChat": 1767597289951
+        },
+        "62857922146084@s.whatsapp.net": {
+          "count": 1,
+          "lastChat": 1767597245363
+        },
+        "6289528634430@s.whatsapp.net": {
+          "count": 1,
+          "lastChat": 1767597378307
+        },
+        "6287786868174@s.whatsapp.net": {
+          "count": 1,
+          "lastChat": 1767597700652
+        }
+      }
+    },
+    "120363337426919615@g.us": {
+      "jid": "120363337426919615@g.us",
+      "name": "Unknown Group",
+      "welcome": true,
+      "leave": true,
+      "antilink": false,
+      "antitoxic": false,
+      "mute": false,
+      "warnings": [],
+      "chatStats": {
+        "6281529274719@s.whatsapp.net": {
+          "count": 1,
+          "lastChat": 1767597449050
+        }
+      }
+    },
+    "120363156176834956@g.us": {
+      "jid": "120363156176834956@g.us",
+      "name": "Unknown Group",
+      "welcome": true,
+      "leave": true,
+      "antilink": false,
+      "antitoxic": false,
+      "mute": false,
+      "warnings": [],
+      "chatStats": {
+        "62895333330303@s.whatsapp.net": {
+          "count": 1,
+          "lastChat": 1767597496010
+        }
+      }
+    },
+    "120363355935333616@g.us": {
+      "jid": "120363355935333616@g.us",
+      "name": "Unknown Group",
+      "welcome": true,
+      "leave": true,
+      "antilink": false,
+      "antitoxic": false,
+      "mute": false,
+      "warnings": [],
+      "chatStats": {
+        "6282132236075@s.whatsapp.net": {
+          "count": 1,
+          "lastChat": 1767597552895
+        },
+        "6285815567213@s.whatsapp.net": {
+          "count": 1,
+          "lastChat": 1767598207312
+        }
+      }
+    },
+    "120363400096286459@g.us": {
+      "jid": "120363400096286459@g.us",
+      "name": "Unknown Group",
+      "welcome": false,
+      "leave": false,
+      "antilink": false,
+      "antitoxic": false,
+      "mute": false,
+      "warnings": [],
+      "goodbye": false,
+      "chatStats": {
+        "8801764591468@s.whatsapp.net": {
+          "count": 1,
+          "lastChat": 1767597682235
+        }
+      }
+    },
+    "120363416440027703@g.us": {
+      "jid": "120363416440027703@g.us",
+      "name": "Unknown Group",
+      "welcome": true,
+      "leave": true,
+      "antilink": false,
+      "antitoxic": false,
+      "mute": false,
+      "warnings": [],
+      "chatStats": {
+        "6282137148970@s.whatsapp.net": {
+          "count": 1,
+          "lastChat": 1767597839266
+        },
+        "6287785017733@s.whatsapp.net": {
+          "count": 1,
+          "lastChat": 1767597974590
+        },
+        "6285815567213@s.whatsapp.net": {
+          "count": 1,
+          "lastChat": 1767598205737
+        },
+        "6282133720708@s.whatsapp.net": {
+          "count": 1,
+          "lastChat": 1767598239531
+        }
+      }
+    },
+    "120363391758509676@g.us": {
+      "jid": "120363391758509676@g.us",
+      "name": "Unknown Group",
+      "welcome": true,
+      "leave": true,
+      "antilink": false,
+      "antitoxic": false,
+      "mute": false,
+      "warnings": [],
+      "chatStats": {
+        "6285815567213@s.whatsapp.net": {
+          "count": 1,
+          "lastChat": 1767598196527
+        }
+      }
+    },
+    "120363355159847173@g.us": {
+      "jid": "120363355159847173@g.us",
+      "name": "Unknown Group",
+      "welcome": true,
+      "leave": true,
+      "antilink": false,
+      "antitoxic": false,
+      "mute": false,
+      "warnings": [],
+      "chatStats": {
+        "6282139938572@s.whatsapp.net": {
+          "count": 1,
+          "lastChat": 1767598247364
+        }
+      }
+    }
+  },
+  "settings": {
+    "selfMode": false
+  },
+  "stats": {
+    "commandsExecuted": 15,
+    "command_menu": 1,
+    "command_tagall": 1,
+    "command_h": 5,
+    "command_welcome": 2,
+    "command_otak": 1,
+    "command_goodbye": 2,
+    "command_setgoodbye": 1,
+    "command_resetgoodbye": 1,
+    "command_rvo": 1
+  },
+  "sewa": {
+    "enabled": false,
+    "groups": {}
+  }
+}
